@@ -1,0 +1,35 @@
+{
+    "name": "마녀의 물약 공방",
+    "short_name": "물약 공방",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#140c2c",
+    "theme_color": "#140c2c",
+    "description": "숨은 재료 성질을 추리해 주문한 물약을 만드는 퍼즐 게임",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
